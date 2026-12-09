@@ -1,0 +1,123 @@
+media:
+  input: assets/img
+  output: /assets/img
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: site
+    label: Contenido del sitio
+    type: file
+    path: content/site.json
+    fields:
+      - name: business
+        label: Datos del negocio
+        type: object
+        fields:
+          - name: phoneDisplay
+            label: Teléfono (como se muestra)
+            type: string
+          - name: phoneDigits
+            label: Teléfono para enlaces (solo números)
+            type: string
+            description: "Sin espacios ni el signo +. Ejemplo: 5631795392"
+          - name: email
+            label: Correo electrónico
+            type: string
+          - name: address
+            label: Ubicación
+            type: string
+          - name: schedule
+            label: Horario
+            type: string
+
+      - name: hero
+        label: Portada
+        type: object
+        fields:
+          - name: eyebrow
+            label: Texto superior
+            type: string
+          - name: title
+            label: Título principal
+            type: text
+            description: "Puedes usar <em>...</em> para resaltar una frase en cursiva."
+          - name: lead
+            label: Texto de introducción
+            type: text
+
+      - name: services
+        label: Servicios
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Nombre del servicio
+            type: string
+          - name: text
+            label: Descripción
+            type: text
+
+      - name: testimonials
+        label: Opiniones
+        type: object
+        list: true
+        fields:
+          - name: quote
+            label: Opinión
+            type: text
+          - name: name
+            label: Nombre
+            type: string
+          - name: place
+            label: Lugar o rol
+            type: string
+          - name: initials
+            label: Iniciales del avatar
+            type: string
+
+      - name: faq
+        label: Preguntas frecuentes
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Pregunta
+            type: string
+          - name: answer
+            label: Respuesta
+            type: text
+
+      - name: gallery
+        label: Galería
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: Categoría
+            type: select
+            options:
+              values:
+                - value: jardines
+                  label: Jardines
+                - value: albercas
+                  label: Albercas
+                - value: fumigacion
+                  label: Fumigación
+          - name: label
+            label: Texto sobre la imagen
+            type: string
+          - name: caption
+            label: Descripción al ampliar
+            type: string
+          - name: alt
+            label: Texto alternativo (accesibilidad)
+            type: string
+          - name: image
+            label: Imagen
+            type: image
+          - name: full
+            label: Imagen grande (opcional)
+            type: image
