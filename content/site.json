@@ -67,6 +67,18 @@
       "name": "Marta y Diego",
       "place": "Terraza en Cuautla",
       "initials": "MD"
+    },
+    {
+      "quote": "La alberca llevaba meses verde y ya habíamos gastado en productos sin resultado. En una semana quedó cristalina y ahora llevan el mantenimiento puntual. Se nota que saben de equipos.",
+      "name": "Roberto G.",
+      "place": "Alberca en Oaxtepec",
+      "initials": "RG"
+    },
+    {
+      "quote": "Tuvimos hormigas y roedores en el jardín. Fumigaron casa y exterior con mucho cuidado, nos explicaron todo y volvieron para el seguimiento. Ya no hemos visto nada.",
+      "name": "Familia Sánchez",
+      "place": "Casa en Yautepec",
+      "initials": "FS"
     }
   ],
   "faq": [
