@@ -12,6 +12,10 @@
     });
   };
 
+  // Convierte rutas absolutas del editor ("/assets/img/x.jpg") en relativas,
+  // para que funcionen igual en un dominio propio o en una subcarpeta de GitHub Pages.
+  const resolveImg = (p) => (typeof p === "string" && p.startsWith("/") ? p.slice(1) : p);
+
   function applyContent(data) {
     if (!data) return;
     const b = data.business || {};
@@ -115,11 +119,11 @@
         const img = itemEl.querySelector("img");
         const cap = itemEl.querySelector(".gallery__cap");
         if (img && item.image) {
-          img.src = item.image;
+          img.src = resolveImg(item.image);
           if (item.alt) img.alt = item.alt;
         }
-        if (item.full) itemEl.dataset.full = item.full;
-        else if (item.image) itemEl.dataset.full = item.image;
+        if (item.full) itemEl.dataset.full = resolveImg(item.full);
+        else if (item.image) itemEl.dataset.full = resolveImg(item.image);
         if (item.caption) itemEl.dataset.caption = item.caption;
         if (item.category) itemEl.dataset.cat = item.category;
         if (cap && item.label) cap.textContent = item.label;
