@@ -9,7 +9,7 @@ bombas de calor y fumigación) en Cuautla, Morelos.
 2. Elige el repositorio **verde-mantenimiento**.
 3. Abre **Contenido del sitio**.
 4. Edita los campos y pulsa **Guardar**.
-5. GitHub Pages publica los cambios automáticamente en 1–2 minutos.
+5. El cambio se publica automáticamente en Netlify en 1–2 minutos.
 
 Se pueden editar:
 
@@ -25,11 +25,12 @@ Se pueden editar:
 
 ## Publicación
 
-- Sitio en línea: <https://marcosescalonazea429-eng.github.io/verde-mantenimiento/>
+- **Sitio principal:** <https://verdemantenimiento.netlify.app/>
 - El código vive en GitHub: <https://github.com/marcosescalonazea429-eng/verde-mantenimiento>
-- GitHub Pages está activado en la rama `main`: cada cambio se publica solo.
+- Publicación automática: cada push a `main` (incluidos los cambios del editor visual)
+  se despliega en Netlify con el flujo `.github/workflows/netlify.yml`.
+- Copia de respaldo en GitHub Pages: <https://marcosescalonazea429-eng.github.io/verde-mantenimiento/>
 - No hay que compilar nada; el sitio es HTML, CSS y JavaScript estáticos.
-- `netlify.toml` se conserva por si más adelante se quiere publicar también en Netlify.
 
 ## Estructura
 

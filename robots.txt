@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marcosescalonazea429-eng.github.io/verde-mantenimiento/sitemap.xml
+Sitemap: https://verdemantenimiento.netlify.app/sitemap.xml
