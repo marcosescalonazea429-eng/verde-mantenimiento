@@ -4,189 +4,138 @@
     "phoneDigits": "5631795392",
     "email": "verdemantenimiento.escalona@gmail.com",
     "address": "Cuautla, Morelos · México",
-    "schedule": "Lun–Vie 8:00–18:00 · Sáb 9:00–14:00"
+    "schedule": "Lunes a viernes de 8:00 a 18:00 · Sábado de 9:00 a 14:00",
+    "coverage": "Cuautla y la zona oriente de Morelos",
+    "areaServed": ["Cuautla", "Zona oriente de Morelos"]
   },
   "hero": {
     "eyebrow": "Jardinería · Albercas · Fumigación · Cuautla",
-    "title": "Jardines, albercas y casas <em>que respiran vida</em>",
-    "lead": "Diseñamos y cuidamos tu jardín, mantenemos tu alberca, instalamos filtrado y bombas de calor, y fumigamos tu casa y jardín. Un solo equipo para todo tu exterior."
+    "title": "Tu jardín, tu alberca y tu hogar, <em>en buenas manos</em>",
+    "lead": "Somos un equipo de Cuautla que cuida jardines y albercas y atiende fumigación en casas, familias y condominios de la zona oriente de Morelos. Te explicamos qué haremos, cuánto cuesta y cuánto tarda, antes de empezar.",
+    "image": "assets/img/hero-jardin.jpg",
+    "imageAlt": "Jardín residencial con césped recortado, arbustos y una zona de descanso",
+    "caption": "Un espacio bien cuidado se disfruta más y requiere menos trabajo del que imaginas."
   },
   "services": [
     {
-      "title": "Diseño y paisajismo",
-      "text": "Proyecto 2D y 3D, selección de especies y planificación por fases. Un jardín pensado para tu luz, tu clima y tu forma de vivir."
+      "id": "jardines",
+      "eyebrow": "Jardines",
+      "title": "Jardines cuidados, sanos y fáciles de mantener",
+      "intro": "Diseñamos, plantamos y mantenemos jardines para casas y condominios. Trabajamos con el clima de Morelos y con el tiempo que tú tienes para cuidarlo.",
+      "includes": [
+        "Diseño y renovación de jardines",
+        "Corte de césped, poda y limpieza",
+        "Plantación de árboles, plantas y césped",
+        "Riego automático e iluminación exterior"
+      ],
+      "audience": "Para casas, familias y condominios que quieren un jardín sano sin complicarse.",
+      "how": "Llámanos, escríbenos por WhatsApp o pide tu cotización. Acordamos una visita para conocer el espacio.",
+      "image": "assets/img/servicio-jardines.jpg",
+      "imageAlt": "Jardín con césped y plantas bien cuidadas"
     },
     {
-      "title": "Mantenimiento mensual",
-      "text": "Visitas programadas de corte, desbroce, abonado y limpieza. Tu jardín siempre listo, sin que tengas que pensar en él."
+      "id": "albercas",
+      "eyebrow": "Albercas",
+      "title": "Albercas limpias y listas para disfrutar",
+      "intro": "Mantenemos el agua limpia y revisamos el equipo de filtrado. También instalamos filtros, bombas y bombas de calor.",
+      "includes": [
+        "Limpieza y balance químico del agua",
+        "Revisión y mantenimiento del filtrado",
+        "Instalación de equipos de filtrado",
+        "Instalación y servicio de bombas de calor"
+      ],
+      "audience": "Para casas, condominios y espacios con alberca que necesitan un servicio constante.",
+      "how": "Llámanos, escríbenos por WhatsApp o pide tu cotización. Acordamos una visita para revisar la alberca y su equipo.",
+      "image": "assets/img/servicio-albercas.jpg",
+      "imageAlt": "Alberca residencial con agua limpia y cristalina"
     },
     {
-      "title": "Césped y plantas",
-      "text": "Instalación de césped natural o artificial, plantación y trasplante de ejemplares. Verde sano desde el primer día."
-    },
-    {
-      "title": "Poda y tala",
-      "text": "Poda de formación, saneamiento y retirada de ejemplares. Con criterio técnico y certificado de gestión de residuos."
-    },
-    {
-      "title": "Riego automático",
-      "text": "Programadores, goteo y aspersión de bajo consumo. Ahorra hasta un 60 % de agua sin perder ni un brote."
-    },
-    {
-      "title": "Iluminación exterior",
-      "text": "Crea ambiente y seguridad con luz cálida de bajo consumo. Diseño nocturno que realza tus árboles y fachadas."
-    },
-    {
-      "title": "Mantenimiento de albercas",
-      "text": "Limpieza, balance químico y revisión de equipos. Agua cristalina y segura durante todo el año."
-    },
-    {
-      "title": "Fumigación de casa y jardín",
-      "text": "Control de insectos, roedores y plagas con productos autorizados y seguimiento. Seguro para tu familia."
-    },
-    {
-      "title": "Filtrado y bombas de calor",
-      "text": "Instalación y mantenimiento de equipos de filtrado y climatización para que disfrutes tu alberca todo el año."
+      "id": "fumigacion",
+      "eyebrow": "Fumigación",
+      "title": "Fumigación de casa y jardín, con explicación clara",
+      "intro": "Atendemos plagas comunes en casa y jardín. Antes de aplicar, te explicamos qué haremos y qué precauciones tomar.",
+      "includes": [
+        "Inspección del área a tratar",
+        "Control de insectos y roedores",
+        "Aplicación en casa y jardín",
+        "Indicaciones de cuidado y seguimiento"
+      ],
+      "audience": "Para casas, familias y administradores que quieren resolver un problema de plagas con claridad.",
+      "how": "Llámanos, escríbenos por WhatsApp o pide tu cotización. Acordamos una visita para revisar el área y explicarte el trabajo.",
+      "image": "assets/img/servicio-fumigacion.jpg",
+      "imageAlt": "Casa con jardín, espacio que se puede proteger contra plagas"
     }
   ],
-  "testimonials": [
+  "process": [
     {
-      "quote": "Teníamos un patio de cemento y hoy es el lugar donde desayunamos todos los domingos. Escucharon cada idea y la mejoraron. La cotización se respetó al peso.",
-      "name": "Lucía M.",
-      "place": "Casa en Cuautla",
-      "initials": "LM"
+      "title": "Visita",
+      "text": "Conocemos tu espacio, escuchamos qué necesitas y revisamos el área."
     },
     {
-      "quote": "Llevamos tres años con su mantenimiento en el condominio. Aparecen el día que dicen, avisan de todo y el jardín nunca ha estado tan sano. Cero llamadas de vecinos quejándose.",
-      "name": "Andrés R.",
-      "place": "Administrador de condominio · Cuernavaca",
-      "initials": "AR"
+      "title": "Cotización",
+      "text": "Te explicamos qué incluye el servicio, el costo y el tiempo estimado, antes de empezar."
     },
     {
-      "quote": "Nos propusieron un jardín de bajo consumo para la terraza y acertaron totalmente. Asesoría honesta, incluso nos quitaron ideas que no nos convenían. Se nota el oficio.",
-      "name": "Marta y Diego",
-      "place": "Terraza en Cuautla",
-      "initials": "MD"
+      "title": "Servicio",
+      "text": "Realizamos el trabajo en la fecha acordada, con cuidado y limpieza."
     },
     {
-      "quote": "La alberca llevaba meses verde y ya habíamos gastado en productos sin resultado. En una semana quedó cristalina y ahora llevan el mantenimiento puntual. Se nota que saben de equipos.",
-      "name": "Roberto G.",
-      "place": "Alberca en Oaxtepec",
-      "initials": "RG"
+      "title": "Seguimiento",
+      "text": "Revisamos el resultado y te decimos cómo mantenerlo."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Jardín",
+      "items": [
+        "Riega por la mañana o al atardecer para que el agua no se evapore tan rápido.",
+        "Corta el césped sin dejarlo demasiado bajo; así resiste mejor el calor.",
+        "Retira hojas y ramas secas para evitar plagas y hongos.",
+        "Revisa el riego una vez por semana: una fuga pequeña puede desperdiciar mucha agua."
+      ]
     },
     {
-      "quote": "Tuvimos hormigas y roedores en el jardín. Fumigaron casa y exterior con mucho cuidado, nos explicaron todo y volvieron para el seguimiento. Ya no hemos visto nada.",
-      "name": "Familia Sánchez",
-      "place": "Casa en Yautepec",
-      "initials": "FS"
+      "title": "Alberca",
+      "items": [
+        "Retira hojas y residuos con frecuencia para que el filtro trabaje menos.",
+        "Revisa el nivel de agua y el filtro cada semana.",
+        "No mezcles productos químicos; pide orientación si no estás seguro.",
+        "Cubre la alberca cuando no la uses para reducir suciedad y evaporación."
+      ]
     }
   ],
   "faq": [
     {
-      "question": "¿La primera visita tiene costo?",
-      "answer": "No. La visita técnica y la cotización son gratuitas y sin compromiso en Cuautla y la zona oriente de Morelos. Medimos, escuchamos y te decimos con honestidad si el proyecto tiene sentido."
+      "question": "¿Cómo pido una visita?",
+      "answer": "Llámanos al +56 3179 5392, escríbenos por WhatsApp o llena el formulario. Te contactamos para acordar día y hora."
     },
     {
-      "question": "¿Cuánto tarda un proyecto completo?",
-      "answer": "Un jardín de 200 m² suele tardar entre 2 y 4 semanas desde la aprobación del diseño. Proyectos grandes o con obra civil pueden llegar a 8 semanas. Siempre damos fecha de inicio y fin por escrito."
+      "question": "¿La visita o la cotización tienen costo?",
+      "answer": "Depende del servicio y de la distancia. Al contactarnos te decimos con claridad si la visita tiene costo y cuánto, antes de agendar."
     },
     {
-      "question": "¿Trabajan fuera de la ciudad?",
-      "answer": "Sí. Nuestra base está en Cuautla, pero atendemos Cuernavaca, Yautepec, Oaxtepec y municipios cercanos del oriente de Morelos. Para mantenimiento recurrente trabajamos en un radio de 40 km."
+      "question": "¿Cómo se calcula el precio?",
+      "answer": "Depende del tamaño del jardín o de la alberca, del servicio y de la frecuencia. Después de conocer el espacio te damos un precio claro y te explicamos qué incluye."
     },
     {
-      "question": "¿Qué incluye el mantenimiento mensual?",
-      "answer": "Corte de césped, desbroce, poda ligera, abonado estacional, control de malas hierbas, revisión del riego y limpieza general. La frecuencia se ajusta a tu jardín y al clima."
+      "question": "¿En qué zonas trabajan?",
+      "answer": "Nuestra base está en Cuautla y atendemos la zona oriente de Morelos. Si estás en otra localidad, pregúntanos y te confirmamos si podemos llegar."
     },
     {
-      "question": "¿Y si el diseño no me convence?",
-      "answer": "Rehacemos el diseño hasta dos veces sin costo antes de empezar la obra. Preferimos perder una semana a construir algo que no te enamore."
-    },
-    {
-      "question": "¿Cada cuánto se le da mantenimiento a una alberca?",
-      "answer": "Depende del uso y del clima. En temporada de calor recomendamos una visita semanal; en invierno suele bastar cada 15 días. Incluye limpieza, balance químico y revisión del filtrado."
+      "question": "¿Cuánto tarda el servicio?",
+      "answer": "Depende del trabajo. En la visita te damos un tiempo aproximado y lo confirmamos antes de empezar."
     },
     {
       "question": "¿La fumigación es segura para niños y mascotas?",
-      "answer": "Sí. Usamos productos autorizados de baja toxicidad y te indicamos el tiempo de reingreso a cada área. Aplicamos con protocolo de seguridad y damos seguimiento para confirmar el resultado."
+      "answer": "Antes de aplicar te explicamos qué producto se usará, qué precauciones tomar y cuánto tiempo esperar antes de usar el área. Si hay niños, mascotas o personas sensibles, avísanos para tomar las medidas necesarias."
     },
     {
-      "question": "¿También instalan filtrado y bombas de calor?",
-      "answer": "Sí. Instalamos equipos nuevos, cambiamos arena y bombas, reparamos fugas y damos mantenimiento a bombas de calor. Te asesoramos según el tamaño de tu alberca y el uso que le des."
-    }
-  ],
-  "gallery": [
-    {
-      "category": "jardines",
-      "caption": "Jardín residencial · zona de estar",
-      "label": "Jardín residencial",
-      "alt": "Jardín residencial con zona de estar",
-      "image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1600&q=85"
+      "question": "¿Atienden condominios?",
+      "answer": "Sí. Trabajamos con casas, familias y administradores de condominios."
     },
     {
-      "category": "jardines",
-      "caption": "Diseño y plantación · proyecto a medida",
-      "label": "Diseño y plantación",
-      "alt": "Diseño de plantación en un jardín",
-      "image": "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1600&q=85"
-    },
-    {
-      "category": "jardines",
-      "caption": "Zonas verdes · mantenimiento integral",
-      "label": "Zonas verdes",
-      "alt": "Zona verde frondosa bien cuidada",
-      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=85"
-    },
-    {
-      "category": "jardines",
-      "caption": "Rincones con alma · patio interior",
-      "label": "Rincones con alma",
-      "alt": "Rincón verde con plantas de interior",
-      "image": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1600&q=85"
-    },
-    {
-      "category": "jardines",
-      "caption": "Terrazas y patios · vegetación en altura",
-      "label": "Terrazas y patios",
-      "alt": "Terraza con vegetación",
-      "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=85"
-    },
-    {
-      "category": "jardines",
-      "caption": "Cuidado estacional · poda y abonado",
-      "label": "Cuidado estacional",
-      "alt": "Jardín florido cuidado",
-      "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1600&q=85"
-    },
-    {
-      "category": "albercas",
-      "caption": "Alberca residencial · agua cristalina",
-      "label": "Alberca residencial",
-      "alt": "Alberca residencial con agua limpia",
-      "image": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=85"
-    },
-    {
-      "category": "albercas",
-      "caption": "Mantenimiento de albercas · servicio recurrente",
-      "label": "Mantenimiento de albercas",
-      "alt": "Alberca familiar con mantenimiento",
-      "image": "https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=1600&q=85"
-    },
-    {
-      "category": "fumigacion",
-      "caption": "Casa y jardín protegidos · fumigación",
-      "label": "Casa y jardín protegidos",
-      "alt": "Casa con jardín protegido contra plagas",
-      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=75",
-      "full": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1600&q=85"
+      "question": "¿Tengo que contratar después de la cotización?",
+      "answer": "No. Puedes revisar la cotización con calma y preguntarnos tus dudas antes de decidir."
     }
   ]
 }

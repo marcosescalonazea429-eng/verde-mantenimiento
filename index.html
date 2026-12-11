@@ -1,81 +1,69 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es-MX">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Verde Mantenimiento · Jardinería, Albercas y Fumigación en Cuautla</title>
-  <meta name="description" content="Jardinería, mantenimiento de albercas, instalación de filtrado y bombas de calor, y fumigación de casas y jardines en Cuautla, Morelos. Primera visita y cotización sin costo.">
-  <meta property="og:title" content="Verde Mantenimiento · Jardinería, Albercas y Fumigación en Cuautla">
-  <meta property="og:description" content="Un solo equipo para todo tu exterior: jardines, albercas, filtrado, bombas de calor y fumigación. Cobertura en Cuautla y la zona oriente de Morelos.">
+  <title>Verde Mantenimiento Â· Jardines, Albercas y FumigaciÃ³n en Cuautla</title>
+  <meta name="description" content="JardinerÃ­a, mantenimiento de albercas, filtrado, bombas de calor y fumigaciÃ³n en Cuautla y la zona oriente de Morelos. Pide tu cotizaciÃ³n por telÃ©fono, WhatsApp o formulario.">
+  <meta property="og:title" content="Verde Mantenimiento Â· Jardines, Albercas y FumigaciÃ³n en Cuautla">
+  <meta property="og:description" content="Un solo equipo para el cuidado de tu jardÃ­n, tu alberca y tu hogar en Cuautla y la zona oriente de Morelos. AtenciÃ³n clara y cercana.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
+  <meta property="og:image" content="assets/img/hero-jardin.jpg">
   <meta name="geo.region" content="MX-MOR">
   <meta name="geo.placename" content="Cuautla, Morelos">
-  <meta name="theme-color" content="#10241a">
+  <meta name="theme-color" content="#1f4a30">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LandscapingBusiness",
+    "@type": "HomeAndConstructionBusiness",
     "name": "Verde Mantenimiento",
-    "description": "Diseño y mantenimiento de jardines, mantenimiento de albercas, instalación de equipo de filtrado y bombas de calor, y fumigación de casas y jardines en Cuautla, Morelos.",
+    "description": "JardinerÃ­a, mantenimiento de albercas, instalaciÃ³n de filtrado y bombas de calor, y fumigaciÃ³n en Cuautla y la zona oriente de Morelos.",
     "telephone": "+5631795392",
     "email": "verdemantenimiento.escalona@gmail.com",
-    "priceRange": "$$",
-    "areaServed": ["Cuautla", "Cuernavaca", "Yautepec", "Oaxtepec", "Zona oriente de Morelos"],
+    "areaServed": ["Cuautla", "Zona oriente de Morelos"],
     "address": { "@type": "PostalAddress", "addressLocality": "Cuautla", "addressRegion": "Morelos", "addressCountry": "MX" },
     "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-14:00"
   }
   </script>
 </head>
-<body>
+<body class="has-action-bar">
   <a class="skip-link" href="#inicio">Saltar al contenido</a>
 
-  <!-- ===== HEADER ===== -->
-  <header class="header" id="header">
+  <!-- ===== ENCABEZADO ===== -->
+  <header class="site-header" id="header">
     <div class="container header__inner">
       <a class="brand" href="#inicio">
-        <img class="brand__mark brand__mark--emblem" src="assets/img/logo-mark-gold.png" width="46" height="46" alt="" aria-hidden="true" decoding="async">
+        <img class="brand__mark" src="assets/img/logo-mark-gold.png" width="48" height="48" alt="" aria-hidden="true" decoding="async">
         <span class="brand__text">
           <strong>Verde Mantenimiento</strong>
-          <small>Jardín · Alberca · Fumigación</small>
+          <small>Jardines Â· Albercas Â· FumigaciÃ³n</small>
         </span>
       </a>
 
-      <nav class="nav" id="nav" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a>
+      <nav class="nav" id="nav" aria-label="NavegaciÃ³n principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#jardines">Jardines</a>
         <a href="#albercas">Albercas</a>
-        <a href="#fumigacion">Fumigación</a>
-        <a href="#galeria">Galería</a>
-        <a href="#opiniones">Opiniones</a>
+        <a href="#fumigacion">FumigaciÃ³n</a>
+        <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
-        <a class="btn btn--primary nav__cta" href="#presupuesto">Pedir cotización</a>
-
-        <div class="nav__extra">
-          <p class="nav__extra-title">¿Hablamos hoy?</p>
-          <a class="nav__extra-btn nav__extra-btn--call" href="tel:+5631795392">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
-            Llamar · +56 3179 5392
-          </a>
-          <a class="nav__extra-btn nav__extra-btn--wa" href="https://wa.me/5631795392?text=Hola%20Verde%20Mantenimiento%2C%20quiero%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">
-            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 2.4a10.6 10.6 0 1 1-5.4 19.7l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 0 1 16 5.4Zm-4.9 4.9c-.3 0-.7.1-1 .4-.4.4-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.7 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4l-2.1-1c-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.4.3-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.7 9.7 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.7-.8c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.3Z"/></svg>
-            Escribir por WhatsApp
-          </a>
-          <span class="nav__extra-note">Lun–Vie 8:00–18:00 · Sáb 9:00–14:00</span>
-        </div>
       </nav>
 
       <div class="header__actions">
-        <a class="header__phone" href="tel:+5631795392">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
-          <span>+56 3179 5392</span>
+        <a class="btn btn--outline btn--header btn--call" href="tel:+5631795392">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
+          <span>Llamar</span>
         </a>
-        <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
-          <span></span><span></span><span></span>
+        <a class="btn btn--primary btn--header" href="#cotizacion">Pedir cotizaciÃ³n</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menÃº">
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-toggle__text">MenÃº</span>
         </button>
       </div>
     </div>
@@ -83,800 +71,509 @@
 
   <main id="inicio">
 
-    <!-- ===== HERO ===== -->
-    <section class="hero">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="hero__overlay" aria-hidden="true"></div>
-
+    <!-- ===== PORTADA ===== -->
+    <section class="hero" aria-labelledby="hero-title">
       <div class="container hero__inner">
-        <p class="eyebrow hero-eyebrow" data-cms="hero.eyebrow">Jardinería · Albercas · Fumigación · Cuautla</p>
-        <h1 data-cms="hero.title">Jardines, albercas y casas <em>que respiran vida</em></h1>
-        <p class="hero__lead" data-cms="hero.lead">Diseñamos y cuidamos tu jardín, mantenemos tu alberca, instalamos filtrado y bombas de calor, y fumigamos tu casa y jardín. Un solo equipo para todo tu exterior.</p>
+        <div class="hero__content">
+          <p class="eyebrow" data-cms="hero.eyebrow">JardinerÃ­a Â· Albercas Â· FumigaciÃ³n</p>
+          <h1 id="hero-title" data-cms="hero.title">Tu jardÃ­n, tu alberca y tu hogar, <em>en buenas manos</em></h1>
+          <p class="hero__lead" data-cms="hero.lead">Ofrecemos jardinerÃ­a, mantenimiento de albercas, instalaciÃ³n de filtrado y bombas de calor, y fumigaciÃ³n en Cuautla y la zona oriente de Morelos. Un solo equipo, con explicaciones claras y trato cercano.</p>
 
-        <div class="hero__cta">
-          <a class="btn btn--primary" href="#presupuesto">
-            Calcular mi cotización
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#cotizacion">Pedir cotizaciÃ³n</a>
+            <a class="btn btn--outline" href="tel:+5631795392">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
+              Llamar ahora
+            </a>
+          </div>
+
+          <a class="hero__whatsapp" href="https://wa.me/5631795392?text=Hola%20Verde%20Mantenimiento%2C%20quiero%20pedir%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">
+            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 2.4a10.6 10.6 0 1 1-5.4 19.7l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 0 1 16 5.4Zm-4.9 4.9c-.3 0-.7.1-1 .4-.4.4-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.7 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4l-2.1-1c-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.4.3-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.7 9.7 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.7-.8c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.3Z"/></svg>
+            O escrÃ­benos por WhatsApp
           </a>
-          <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
         </div>
 
-        <ul class="hero__trust">
+        <div class="hero__media">
+          <img src="assets/img/hero-jardin.jpg" alt="JardÃ­n residencial con cÃ©sped recortado, arbustos y una zona de descanso" width="1400" height="1050" loading="eager" decoding="async" data-cms="hero.image">
+          <p class="hero__caption" data-cms="hero.caption">Un espacio bien cuidado se disfruta mÃ¡s y requiere menos trabajo del que imaginas.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="trust-strip">
           <li>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.4 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2Z"/></svg>
-            <span><strong>4.9 / 5</strong> · 180 reseñas</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 4C10 4 4 9 4 16c0 2 1 4 1 4s2-8 13-11c-6 4-9 8-9 11" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Jardines, albercas y fumigaciÃ³n</span>
           </li>
           <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>+320 espacios cuidados</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span>Cuautla y zona oriente de Morelos</span>
           </li>
           <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z" stroke-linejoin="round"/></svg>
-            <span>Garantía de 2 años</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-contact="schedule">Lunes a viernes de 8:00 a 18:00 Â· SÃ¡bado de 9:00 a 14:00</span>
           </li>
         </ul>
       </div>
-
-      <aside class="hero__card" aria-label="Filosofía de la empresa">
-        <svg class="hero__card-leaf" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <path d="M16 28C16 18 21 11 30 8c-.7 10-5.5 17-14 20Z" fill="currentColor"/>
-        </svg>
-        <p class="hero__card-quote">«El jardín, el agua y tu casa: todo merece el mismo cuidado.»</p>
-        <p class="hero__card-author">— Equipo Verde Mantenimiento</p>
-      </aside>
-
-      <a class="hero__scroll" href="#servicios" aria-label="Descubrir servicios">
-        <span>Descubrir</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 4v16m0 0 6-6m-6 6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
     </section>
-
-    <!-- ===== MARQUEE ===== -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>Diseño de jardines</span><span>Albercas</span><span>Fumigación</span><span>Riego eficiente</span><span>Poda y tala</span><span>Filtrado y bombeo</span><span>Bombas de calor</span><span>Control de plagas</span>
-        <span>Diseño de jardines</span><span>Albercas</span><span>Fumigación</span><span>Riego eficiente</span><span>Poda y tala</span><span>Filtrado y bombeo</span><span>Bombas de calor</span><span>Control de plagas</span>
-      </div>
-    </div>
 
     <!-- ===== SERVICIOS ===== -->
-    <section class="section" id="servicios">
+    <section class="section services" aria-labelledby="servicios-title">
       <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Lo que hacemos</p>
-          <h2>Todo tu exterior, <em>en un solo equipo</em></h2>
-          <p class="section-lead">Jardín, alberca y casa cuidados con el mismo estándar. Especies nativas, riego inteligente, filtrado eficiente y control de plagas profesional.</p>
+        <div class="section-head">
+          <p class="eyebrow">Servicios</p>
+          <h2 id="servicios-title">Elige el servicio que necesitas</h2>
+          <p class="section-lead">Tres Ã¡reas, un mismo equipo. En cada una te explicamos quÃ© incluye, para quiÃ©n es y cÃ³mo pedir una visita.</p>
         </div>
 
-        <div class="services">
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">01</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20 9 6l5 14M6.5 15h7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.5" cy="16.5" r="3.5"/><path d="m17.5 13 .8-3h-1.6l.8 3Z" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>Diseño y paisajismo</h3>
-            <p>Proyecto 2D y 3D, selección de especies y planificación por fases. Un jardín pensado para tu luz, tu clima y tu forma de vivir.</p>
-            <a class="card__link" href="#presupuesto">Calcular inversión <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">02</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 4 18 20M8.5 6.5l9 11M4.5 8.5c2.5-2.5 6.5-2.5 9 0M10.5 15.5c2.5 2.5 6.5 2.5 9 0" stroke-linecap="round"/></svg>
-            </span>
-            <h3>Mantenimiento mensual</h3>
-            <p>Visitas programadas de corte, desbroce, abonado y limpieza. Tu jardín siempre listo, sin que tengas que pensar en él.</p>
-            <a class="card__link" href="#presupuesto">Calcular cuota <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">03</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20c0-7 3-12 8-15M12 20c0-6 2.5-10 8-12M4 20h16" stroke-linecap="round"/><path d="M7 14c1.5 1 3 1 4.5 0M13 14c1.5 1 3 1 4.5 0" stroke-linecap="round"/></svg>
-            </span>
-            <h3>Césped y plantas</h3>
-            <p>Instalación de césped natural o artificial, plantación y trasplante de ejemplares. Verde sano desde el primer día.</p>
-            <a class="card__link" href="#presupuesto">Ver opciones <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">04</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21V9" stroke-linecap="round"/><path d="M12 12c0-4 2.5-6.5 7-7-.5 4.5-3 7-7 7ZM12 15c0-3-2-5-5.5-5.5C7 13 8.5 15 12 15Z" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>Poda y tala</h3>
-            <p>Poda de formación, saneamiento y retirada de ejemplares. Con criterio técnico y certificado de gestión de residuos.</p>
-            <a class="card__link" href="#presupuesto">Pedir visita <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">05</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3Z" stroke-linejoin="round"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5" stroke-linecap="round"/></svg>
-            </span>
-            <h3>Riego automático</h3>
-            <p>Programadores, goteo y aspersión de bajo consumo. Ahorra hasta un 60 % de agua sin perder ni un brote.</p>
-            <a class="card__link" href="#presupuesto">Ahorrar agua <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">06</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>Iluminación exterior</h3>
-            <p>Crea ambiente y seguridad con luz cálida de bajo consumo. Diseño nocturno que realza tus árboles y fachadas.</p>
-            <a class="card__link" href="#presupuesto">Iluminar <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">07</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3Z" stroke-linejoin="round"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5" stroke-linecap="round"/></svg>
-            </span>
-            <h3>Mantenimiento de albercas</h3>
-            <p>Limpieza, balance químico y revisión de equipos. Agua cristalina y segura durante todo el año.</p>
-            <a class="card__link" href="#albercas">Ver mantenimiento <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">08</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>Fumigación de casa y jardín</h3>
-            <p>Control de insectos, roedores y plagas con productos autorizados y seguimiento. Seguro para tu familia.</p>
-            <a class="card__link" href="#fumigacion">Proteger mi casa <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="card reveal">
-            <span class="card__num" aria-hidden="true">09</span>
-            <span class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16l-6 7.2V19l-4-2.2v-4.6L4 5Z" stroke-linejoin="round"/><path d="M17 15s2 2.2 2 3.5a2 2 0 1 1-4 0C15 17.2 17 15 17 15Z" stroke-linejoin="round"/></svg>
-            </span>
-            <h3>Filtrado y bombas de calor</h3>
-            <p>Instalación y mantenimiento de equipos de filtrado y climatización para que disfrutes tu alberca todo el año.</p>
-            <a class="card__link" href="#presupuesto">Cotizar equipo <span aria-hidden="true">→</span></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== ALBERCAS ===== -->
-    <section class="section pools" id="albercas">
-      <div class="container pools__grid">
-        <div class="pools__media reveal">
-          <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1100&q=80" alt="Alberca residencial con agua limpia y cristalina" loading="lazy" decoding="async">
-          <div class="pools__badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3Z" stroke-linejoin="round"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5" stroke-linecap="round"/></svg>
-            <div><strong>Agua cristalina</strong><span>todo el año</span></div>
+        <article class="service" id="jardines" aria-labelledby="jardines-title" data-service="jardines">
+          <div class="service__media">
+            <img src="assets/img/servicio-jardines.jpg" alt="JardÃ­n con cÃ©sped y plantas bien cuidadas" width="1200" height="900" loading="lazy" decoding="async">
           </div>
-        </div>
+          <div class="service__body">
+            <p class="eyebrow" data-service-eyebrow>Jardines</p>
+            <h3 id="jardines-title" data-service-title>Jardines cuidados, sanos y fÃ¡ciles de mantener</h3>
+            <p class="service__intro" data-service-intro>DiseÃ±amos, plantamos y mantenemos jardines para casas y condominios. Trabajamos con el clima de Morelos y con el tiempo que tÃº tienes para cuidarlo.</p>
 
-        <div class="pools__body reveal">
-          <p class="eyebrow">Albercas</p>
-          <h2>Tu alberca, <em>siempre lista</em></h2>
-          <p>Nos encargamos de que el agua esté limpia, segura y a la temperatura ideal. Mantenimiento recurrente, equipos nuevos y servicio técnico especializado.</p>
-
-          <div class="pool-list">
-            <article class="pool-list__item">
-              <span class="pool-list__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3Z" stroke-linejoin="round"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5" stroke-linecap="round"/></svg>
-              </span>
+            <div class="service__details">
               <div>
-                <h3>Mantenimiento integral</h3>
-                <p>Limpieza, cepillado, balance químico y revisión de equipos, con visitas programadas.</p>
+                <h4>QuÃ© incluye</h4>
+                <ul class="check-list" data-service-includes>
+                  <li>DiseÃ±o y renovaciÃ³n de jardines</li>
+                  <li>Corte de cÃ©sped, poda y limpieza</li>
+                  <li>PlantaciÃ³n de Ã¡rboles, plantas y cÃ©sped</li>
+                  <li>Riego automÃ¡tico e iluminaciÃ³n exterior</li>
+                </ul>
               </div>
-            </article>
-
-            <article class="pool-list__item">
-              <span class="pool-list__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16l-6 7.2V19l-4-2.2v-4.6L4 5Z" stroke-linejoin="round"/></svg>
-              </span>
-              <div>
-                <h3>Equipo de filtrado</h3>
-                <p>Instalación de filtros y bombas, cambio de arena, reparación y mantenimiento continuo.</p>
+              <div class="service__side">
+                <div class="service__for">
+                  <h4>Para quiÃ©n es</h4>
+                  <p data-service-for>Para casas, familias y condominios que quieren un jardÃ­n sano sin complicarse.</p>
+                </div>
+                <div class="service__how-block">
+                  <h4>CÃ³mo pedir una visita</h4>
+                  <p data-service-how>LlÃ¡manos, escrÃ­benos por WhatsApp o pide tu cotizaciÃ³n. Acordamos una visita para conocer el espacio.</p>
+                </div>
               </div>
-            </article>
-
-            <article class="pool-list__item">
-              <span class="pool-list__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19" stroke-linecap="round"/></svg>
-              </span>
-              <div>
-                <h3>Bombas de calor</h3>
-                <p>Instalación y servicio para climatizar tu alberca y disfrutarla también en invierno.</p>
-              </div>
-            </article>
-          </div>
-
-          <a class="btn btn--primary" href="#presupuesto">Cotizar mi alberca</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== FUMIGACIÓN ===== -->
-    <section class="section pest" id="fumigacion">
-      <div class="container">
-        <div class="pest__card reveal">
-          <div class="pest__body">
-            <p class="eyebrow">Fumigación</p>
-            <h2>Casa y jardín, <em>libres de plagas</em></h2>
-            <p>Fumigación segura para tu familia y tus mascotas, con productos autorizados y seguimiento. Atendemos insectos, roedores y plagas de jardín.</p>
-            <ul class="pest__list">
-              <li><span aria-hidden="true">✓</span> Inspección y diagnóstico sin costo</li>
-              <li><span aria-hidden="true">✓</span> Productos autorizados de baja toxicidad</li>
-              <li><span aria-hidden="true">✓</span> Garantía y visitas de seguimiento</li>
-              <li><span aria-hidden="true">✓</span> Casas, condominios y comercios</li>
-            </ul>
-            <a class="btn btn--primary" href="#presupuesto">Cotizar fumigación</a>
-          </div>
-          <div class="pest__media">
-            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1100&q=80" alt="Casa con jardín protegida contra plagas" loading="lazy" decoding="async">
-            <div class="pest__badge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span>Protocolo seguro para niños y mascotas</span>
+            </div>
+            <div class="service__actions">
+              <a class="btn btn--primary" href="#cotizacion" data-preselect="jardines">Pedir cotizaciÃ³n</a>
+              <a class="btn btn--outline" href="tel:+5631795392">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
+                Llamar
+              </a>
             </div>
           </div>
-        </div>
+        </article>
+
+        <article class="service service--reverse" id="albercas" aria-labelledby="albercas-title" data-service="albercas">
+          <div class="service__media">
+            <img src="assets/img/servicio-albercas.jpg" alt="Alberca residencial con agua limpia y cristalina" width="1200" height="900" loading="lazy" decoding="async">
+          </div>
+          <div class="service__body">
+            <p class="eyebrow" data-service-eyebrow>Albercas</p>
+            <h3 id="albercas-title" data-service-title>Albercas limpias y listas para disfrutar</h3>
+            <p class="service__intro" data-service-intro>Mantenemos el agua limpia y revisamos el equipo de filtrado. TambiÃ©n instalamos filtros, bombas y bombas de calor.</p>
+
+            <div class="service__details">
+              <div>
+                <h4>QuÃ© incluye</h4>
+                <ul class="check-list" data-service-includes>
+                  <li>Limpieza y balance quÃ­mico del agua</li>
+                  <li>RevisiÃ³n y mantenimiento del filtrado</li>
+                  <li>InstalaciÃ³n de equipos de filtrado</li>
+                  <li>InstalaciÃ³n y servicio de bombas de calor</li>
+                </ul>
+              </div>
+              <div class="service__side">
+                <div class="service__for">
+                  <h4>Para quiÃ©n es</h4>
+                  <p data-service-for>Para casas, condominios y espacios con alberca que necesitan un servicio constante.</p>
+                </div>
+                <div class="service__how-block">
+                  <h4>CÃ³mo pedir una visita</h4>
+                  <p data-service-how>LlÃ¡manos, escrÃ­benos por WhatsApp o pide tu cotizaciÃ³n. Acordamos una visita para revisar la alberca y su equipo.</p>
+                </div>
+              </div>
+            </div>
+            <div class="service__actions">
+              <a class="btn btn--primary" href="#cotizacion" data-preselect="albercas">Pedir cotizaciÃ³n</a>
+              <a class="btn btn--outline" href="tel:+5631795392">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
+                Llamar
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="service" id="fumigacion" aria-labelledby="fumigacion-title" data-service="fumigacion">
+          <div class="service__media">
+            <img src="assets/img/servicio-fumigacion.jpg" alt="Casa con jardÃ­n, espacio que se puede proteger contra plagas" width="1200" height="900" loading="lazy" decoding="async">
+          </div>
+          <div class="service__body">
+            <p class="eyebrow" data-service-eyebrow>FumigaciÃ³n</p>
+            <h3 id="fumigacion-title" data-service-title>FumigaciÃ³n de casa y jardÃ­n, con explicaciÃ³n clara</h3>
+            <p class="service__intro" data-service-intro>Atendemos plagas comunes en casa y jardÃ­n. Antes de aplicar, te explicamos quÃ© haremos y quÃ© precauciones tomar.</p>
+
+            <div class="service__details">
+              <div>
+                <h4>QuÃ© incluye</h4>
+                <ul class="check-list" data-service-includes>
+                  <li>InspecciÃ³n del Ã¡rea a tratar</li>
+                  <li>Control de insectos y roedores</li>
+                  <li>AplicaciÃ³n en casa y jardÃ­n</li>
+                  <li>Indicaciones de cuidado y seguimiento</li>
+                </ul>
+              </div>
+              <div class="service__side">
+                <div class="service__for">
+                  <h4>Para quiÃ©n es</h4>
+                  <p data-service-for>Para casas, familias y administradores que quieren resolver un problema de plagas con claridad.</p>
+                </div>
+                <div class="service__how-block">
+                  <h4>CÃ³mo pedir una visita</h4>
+                  <p data-service-how>LlÃ¡manos, escrÃ­benos por WhatsApp o pide tu cotizaciÃ³n. Acordamos una visita para revisar el Ã¡rea y explicarte el trabajo.</p>
+                </div>
+              </div>
+            </div>
+            <div class="service__actions">
+              <a class="btn btn--primary" href="#cotizacion" data-preselect="fumigacion">Pedir cotizaciÃ³n</a>
+              <a class="btn btn--outline" href="tel:+5631795392">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
+                Llamar
+              </a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- ===== NOSOTROS ===== -->
-    <section class="section about" id="nosotros">
+    <section class="section about" id="nosotros" aria-labelledby="nosotros-title">
       <div class="container about__grid">
-        <div class="about__media reveal">
-          <img class="about__img-main" src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1100&q=80" alt="Jardín residencial con césped cuidado y vegetación" loading="lazy" decoding="async">
-          <img class="about__img-small" src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=80" alt="Detalle de hojas verdes" loading="lazy" decoding="async">
-          <span class="about__badge"><strong>15</strong><span>años<br>creando verde</span></span>
-        </div>
+        <div class="about__body">
+          <p class="eyebrow">Nosotros</p>
+          <h2 id="nosotros-title">Un equipo de Cuautla para el cuidado de tu espacio</h2>
+          <p>Verde Mantenimiento atiende jardines, albercas y fumigaciÃ³n en casas, familias y condominios de Cuautla y la zona oriente de Morelos.</p>
+          <p>Nos gusta explicar las cosas con claridad: quÃ© vamos a hacer, cuÃ¡nto cuesta y cuÃ¡nto tiempo toma. AsÃ­ puedes decidir con tranquilidad.</p>
 
-        <div class="about__body reveal">
-          <p class="eyebrow">Quiénes somos</p>
-          <h2>Jardineros de oficio, <em>paisajistas de mirada</em></h2>
-          <p>Empezamos con una camioneta y tres herramientas. Hoy somos un equipo de jardineros, paisajistas, técnicos de albercas y especialistas en control de plagas que comparte una idea sencilla: <strong>un exterior bien cuidado mejora la vida de quien lo habita</strong>.</p>
-          <p>No creemos en los jardines de catálogo. Escuchamos cómo usas tu espacio, cuánto tiempo tienes y qué te gustaría sentir al abrir la puerta. Después, lo hacemos crecer.</p>
-
-          <ul class="checklist">
-            <li><span aria-hidden="true">✓</span> Equipo propio, sin subcontratar</li>
-            <li><span aria-hidden="true">✓</span> Especies nativas y de bajo consumo de agua</li>
-            <li><span aria-hidden="true">✓</span> Cotización cerrada y sin sorpresas</li>
-            <li><span aria-hidden="true">✓</span> Garantía de plantación de 2 años</li>
+          <ul class="check-list">
+            <li>Trato respetuoso y comunicaciÃ³n clara.</li>
+            <li>Trabajo limpio y cuidadoso.</li>
+            <li>AtenciÃ³n a casas, familias y condominios.</li>
+            <li>JardÃ­n, alberca y fumigaciÃ³n con el mismo equipo.</li>
           </ul>
-
-          <div class="stats">
-            <div class="stat"><strong><span data-count="15">0</span></strong><span>años de experiencia</span></div>
-            <div class="stat"><strong><span data-count="320" data-suffix="+">0</span></strong><span>espacios cuidados</span></div>
-            <div class="stat"><strong><span data-count="98" data-suffix="%">0</span></strong><span>clientes que repiten</span></div>
-          </div>
+        </div>
+        <div class="about__media">
+          <img src="assets/img/servicio-jardines.jpg" alt="Detalle de un jardÃ­n verde y bien cuidado" width="1200" height="900" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
 
-    <!-- ===== PROCESO ===== -->
-    <section class="section" id="proceso">
+    <!-- ===== ASÃ TRABAJAMOS ===== -->
+    <section class="section process" id="proceso" aria-labelledby="proceso-title">
       <div class="container">
-        <div class="section-head section-head--center reveal">
-          <p class="eyebrow">Cómo trabajamos</p>
-          <h2>De la idea al jardín, <em>sin sobresaltos</em></h2>
-          <p class="section-lead">Un proceso claro, con fechas y una sola persona de contacto. Tú decides, nosotros nos ensuciamos las manos.</p>
+        <div class="section-head section-head--center">
+          <p class="eyebrow">AsÃ­ trabajamos</p>
+          <h2 id="proceso-title">Cuatro pasos claros, de la visita al seguimiento</h2>
+          <p class="section-lead">Sabes quÃ© va a pasar en cada momento. Sin sorpresas y sin tener que perseguir a nadie.</p>
         </div>
 
-        <div class="steps">
-          <article class="step reveal">
-            <span class="step__num">01</span>
-            <h3>Escuchamos</h3>
-            <p>Visita gratuita, medimos y entendemos cómo vives tu espacio. Sin compromiso.</p>
+        <ol class="steps">
+          <li class="step" data-process>
+            <span class="step__num" aria-hidden="true">1</span>
+            <h3>Visita</h3>
+            <p>Conocemos tu espacio y escuchamos quÃ© necesitas.</p>
+          </li>
+          <li class="step" data-process>
+            <span class="step__num" aria-hidden="true">2</span>
+            <h3>CotizaciÃ³n</h3>
+            <p>Te explicamos quÃ© incluye el servicio y el costo, antes de empezar.</p>
+          </li>
+          <li class="step" data-process>
+            <span class="step__num" aria-hidden="true">3</span>
+            <h3>Servicio</h3>
+            <p>Realizamos el trabajo en la fecha acordada, con cuidado y limpieza.</p>
+          </li>
+          <li class="step" data-process>
+            <span class="step__num" aria-hidden="true">4</span>
+            <h3>Seguimiento</h3>
+            <p>Revisamos el resultado y te decimos cÃ³mo mantenerlo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONSEJOS ===== -->
+    <section class="section tips" id="consejos" aria-labelledby="consejos-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Consejos Ãºtiles</p>
+          <h2 id="consejos-title">PequeÃ±os cuidados que hacen diferencia</h2>
+          <p class="section-lead">Ideas sencillas para mantener tu jardÃ­n y tu alberca mejor, mientras llega tu prÃ³xima visita.</p>
+        </div>
+
+        <div class="tips__grid">
+          <article class="tip-card" data-tip>
+            <h3>JardÃ­n</h3>
+            <ul class="check-list">
+              <li>Riega por la maÃ±ana o al atardecer para que el agua no se evapore tan rÃ¡pido.</li>
+              <li>Corta el cÃ©sped sin dejarlo demasiado bajo; asÃ­ resiste mejor el calor.</li>
+              <li>Retira hojas y ramas secas para evitar plagas y hongos.</li>
+              <li>Revisa el riego una vez por semana: una fuga pequeÃ±a puede desperdiciar mucha agua.</li>
+            </ul>
           </article>
-          <article class="step reveal">
-            <span class="step__num">02</span>
-            <h3>Diseñamos</h3>
-            <p>Plano, selección de especies y cotización cerrada. Ajustamos hasta que encaje.</p>
-          </article>
-          <article class="step reveal">
-            <span class="step__num">03</span>
-            <h3>Construimos</h3>
-            <p>Equipo propio, plazos firmes y obra limpia. Te informamos cada semana.</p>
-          </article>
-          <article class="step reveal">
-            <span class="step__num">04</span>
-            <h3>Cuidamos</h3>
-            <p>Mantenimiento a medida para tu jardín, tu alberca y tu hogar, temporada tras temporada.</p>
+
+          <article class="tip-card" data-tip>
+            <h3>Alberca</h3>
+            <ul class="check-list">
+              <li>Retira hojas y residuos con frecuencia para que el filtro trabaje menos.</li>
+              <li>Revisa el nivel de agua y el filtro cada semana.</li>
+              <li>No mezcles productos quÃ­micos; pide orientaciÃ³n si no estÃ¡s seguro.</li>
+              <li>Cubre la alberca cuando no la uses para reducir suciedad y evaporaciÃ³n.</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== CALCULADORA ===== -->
-    <section class="section calc-section" id="presupuesto">
+    <!-- ===== PREGUNTAS FRECUENTES ===== -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
       <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Cotización en 30 segundos</p>
-          <h2>Calcula una <em>estimación real</em></h2>
-          <p class="section-lead">Elige el servicio y ajusta los detalles. Verás un rango orientativo al instante; el precio final se confirma en la visita gratuita.</p>
+        <div class="section-head section-head--center">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 id="faq-title">Dudas que resolvemos antes de empezar</h2>
         </div>
 
-        <div class="calc reveal">
-          <form class="calc__form" id="calcForm" aria-label="Calculadora de cotización">
-            <div class="field">
-              <label for="calcService">¿Qué necesitas?</label>
-              <div class="select-wrap">
-                <select id="calcService">
-                  <option value="mantenimiento">Mantenimiento de jardín</option>
-                  <option value="diseno">Diseño y paisajismo</option>
-                  <option value="cesped">Césped y plantación</option>
-                  <option value="poda">Poda y tala</option>
-                  <option value="riego">Riego automático</option>
-                  <option value="fumigacion">Fumigación de casa y jardín</option>
-                  <option value="alberca">Mantenimiento de alberca</option>
-                  <option value="filtrado">Equipo de filtrado</option>
-                  <option value="calefaccion">Bomba de calor</option>
-                </select>
-              </div>
-            </div>
+        <div class="faq__list">
+          <details class="faq__item" data-faq>
+            <summary><span>Â¿CÃ³mo pido una visita?</span></summary>
+            <div class="faq__answer"><p>LlÃ¡manos al +56 3179 5392, escrÃ­benos por WhatsApp o llena el formulario. Te contactamos para acordar dÃ­a y hora.</p></div>
+          </details>
 
-            <div class="field">
-              <div class="field__row">
-                <label for="calcArea" id="calcAreaLabel">Superficie del jardín</label>
-                <output id="calcAreaOut" for="calcArea">200 m²</output>
-              </div>
-              <input type="range" id="calcArea" min="20" max="1500" step="10" value="200">
-              <div class="field__hint"><span id="calcAreaMin">20 m²</span><span id="calcAreaMax">1,500 m²</span></div>
-            </div>
+          <details class="faq__item" data-faq>
+            <summary><span>Â¿La visita o la cotizaciÃ³n tienen costo?</span></summary>
+            <div class="faq__answer"><p>Depende del servicio y de la distancia. Al contactarnos te decimos con claridad si la visita tiene costo y cuÃ¡nto, antes de agendar.</p></div>
+          </details>
 
-            <div class="field" id="freqField">
-              <label for="calcFreq">Frecuencia de visita</label>
-              <div class="select-wrap">
-                <select id="calcFreq">
-                  <option value="semanal">Semanal</option>
-                  <option value="quincenal" selected>Quincenal</option>
-                  <option value="mensual">Mensual</option>
-                </select>
-              </div>
-            </div>
+          <details class="faq__item" data-faq>
+            <summary><span>Â¿CÃ³mo se calcula el precio?</span></summary>
+            <div class="faq__answer"><p>Depende del tamaÃ±o del jardÃ­n o de la alberca, del servicio y de la frecuencia. DespuÃ©s de conocer el espacio te damos un precio claro y te explicamos quÃ© incluye.</p></div>
+          </details>
 
-            <fieldset class="field field--extras">
-              <legend>Extras <span>(opcional)</span></legend>
-              <div class="chips" id="calcExtras"></div>
-            </fieldset>
-          </form>
+          <details class="faq__item" data-faq>
+            <summary><span>Â¿En quÃ© zonas trabajan?</span></summary>
+            <div class="faq__answer"><p>Nuestra base estÃ¡ en Cuautla y atendemos la zona oriente de Morelos. Si estÃ¡s en otra localidad, pregÃºntanos y te confirmamos si podemos llegar.</p></div>
+          </details>
 
-          <div class="calc__result">
-            <p class="calc__label">Estimación orientativa</p>
-            <p class="calc__price"><span id="calcPrice">$0 – $0</span></p>
-            <p class="calc__unit" id="calcUnit">/ mes</p>
-            <p class="calc__note" id="calcNote">Servicio mensual con visitas programadas.</p>
-            <ul class="calc__list" id="calcList"></ul>
-            <a class="btn btn--dark calc__cta" href="#contacto">Solicitar visita gratuita</a>
-            <p class="calc__fine">Precios en MXN + IVA. El precio final se confirma en la visita gratuita.</p>
-          </div>
+          <details class="faq__item" data-faq>
+            <summary><span>Â¿CuÃ¡nto tarda el servicio?</span></summary>
+            <div class="faq__answer"><p>Depende del trabajo. En la visita te damos un tiempo aproximado y lo confirmamos antes de empezar.</p></div>
+          </details>
+
+          <details class="faq__item" data-faq>
+            <summary><span>Â¿La fumigaciÃ³n es segura para niÃ±os y mascotas?</span></summary>
+            <div class="faq__answer"><p>Antes de aplicar te explicamos quÃ© producto se usarÃ¡, quÃ© precauciones tomar y cuÃ¡nto tiempo esperar antes de usar el Ã¡rea. Si hay niÃ±os, mascotas o personas sensibles, avÃ­sanos para tomar las medidas necesarias.</p></div>
+          </details>
+
+          <details class="faq__item" data-faq>
+            <summary><span>Â¿Atienden condominios?</span></summary>
+            <div class="faq__answer"><p>SÃ­. Trabajamos con casas, familias y administradores de condominios.</p></div>
+          </details>
+
+          <details class="faq__item" data-faq>
+            <summary><span>Â¿Tengo que contratar despuÃ©s de la cotizaciÃ³n?</span></summary>
+            <div class="faq__answer"><p>No. Puedes revisar la cotizaciÃ³n con calma y preguntarnos tus dudas antes de decidir.</p></div>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- ===== GALERÍA ===== -->
-    <section class="section" id="galeria">
+    <!-- ===== CONTACTO Y COTIZACIÃ“N ===== -->
+    <section class="section contact" id="contacto" aria-labelledby="contacto-title">
       <div class="container">
-        <div class="section-head section-head--center reveal">
-          <p class="eyebrow">Nuestro trabajo</p>
-          <h2>Resultados que <em>hablan por sí solos</em></h2>
-          <p class="section-lead">Jardines, albercas y espacios protegidos. Una muestra de proyectos recientes; toca cualquier imagen para verla en grande.</p>
-        </div>
-
-        <div class="filters reveal" role="group" aria-label="Filtrar galería">
-          <button class="filter is-active" data-filter="all">Todo</button>
-          <button class="filter" data-filter="jardines">Jardines</button>
-          <button class="filter" data-filter="albercas">Albercas</button>
-          <button class="filter" data-filter="fumigacion">Fumigación</button>
-        </div>
-
-        <div class="gallery" id="gallery">
-          <button class="gallery__item reveal" data-cat="jardines" data-caption="Jardín residencial · zona de estar" data-full="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=75" alt="Jardín residencial con zona de estar" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Jardín residencial</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-
-          <button class="gallery__item reveal" data-cat="jardines" data-caption="Diseño y plantación · proyecto a medida" data-full="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=75" alt="Diseño de plantación en un jardín" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Diseño y plantación</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-
-          <button class="gallery__item reveal" data-cat="jardines" data-caption="Zonas verdes · mantenimiento integral" data-full="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=75" alt="Zona verde frondosa bien cuidada" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Zonas verdes</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-
-          <button class="gallery__item reveal" data-cat="jardines" data-caption="Rincones con alma · patio interior" data-full="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=800&q=75" alt="Rincón verde con plantas de interior" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Rincones con alma</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-
-          <button class="gallery__item reveal" data-cat="jardines" data-caption="Terrazas y patios · vegetación en altura" data-full="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=75" alt="Terraza con vegetación" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Terrazas y patios</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-
-          <button class="gallery__item reveal" data-cat="jardines" data-caption="Cuidado estacional · poda y abonado" data-full="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=75" alt="Jardín florido cuidado" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Cuidado estacional</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-
-          <button class="gallery__item reveal" data-cat="albercas" data-caption="Alberca residencial · agua cristalina" data-full="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=75" alt="Alberca residencial con agua limpia" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Alberca residencial</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-
-          <button class="gallery__item reveal" data-cat="albercas" data-caption="Mantenimiento de albercas · servicio recurrente" data-full="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=800&q=75" alt="Alberca familiar con mantenimiento" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Mantenimiento de albercas</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-
-          <button class="gallery__item reveal" data-cat="fumigacion" data-caption="Casa y jardín protegidos · fumigación" data-full="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1600&q=85">
-            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=75" alt="Casa con jardín protegido contra plagas" loading="lazy" decoding="async">
-            <span class="gallery__overlay"><span class="gallery__cap">Casa y jardín protegidos</span><span class="gallery__zoom" aria-hidden="true">↗</span></span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== OPINIONES ===== -->
-    <section class="section testimonials" id="opiniones">
-      <div class="container">
-        <div class="section-head section-head--center reveal">
-          <p class="eyebrow">Opiniones</p>
-          <h2>Lo que dicen <em>de nosotros</em></h2>
-        </div>
-
-        <div class="tst reveal" id="tst">
-          <div class="tst__viewport">
-            <div class="tst__track" id="tstTrack">
-              <article class="tst__slide">
-                <div class="tst__card">
-                  <span class="tst__quote" aria-hidden="true">“</span>
-                  <div class="tst__stars" aria-label="5 de 5 estrellas">★★★★★</div>
-                  <blockquote>Teníamos un patio de cemento y hoy es el lugar donde desayunamos todos los domingos. Escucharon cada idea y la mejoraron. La cotización se respetó al peso.</blockquote>
-                  <div class="tst__author">
-                    <span class="tst__avatar" aria-hidden="true">LM</span>
-                    <div><strong>Lucía M.</strong><span>Casa en Cuautla</span></div>
-                  </div>
-                </div>
-              </article>
-
-              <article class="tst__slide">
-                <div class="tst__card">
-                  <span class="tst__quote" aria-hidden="true">“</span>
-                  <div class="tst__stars" aria-label="5 de 5 estrellas">★★★★★</div>
-                  <blockquote>Llevamos tres años con su mantenimiento en el condominio. Aparecen el día que dicen, avisan de todo y el jardín nunca ha estado tan sano. Cero llamadas de vecinos quejándose.</blockquote>
-                  <div class="tst__author">
-                    <span class="tst__avatar" aria-hidden="true">AR</span>
-                    <div><strong>Andrés R.</strong><span>Administrador de condominio · Cuernavaca</span></div>
-                  </div>
-                </div>
-              </article>
-
-              <article class="tst__slide">
-                <div class="tst__card">
-                  <span class="tst__quote" aria-hidden="true">“</span>
-                  <div class="tst__stars" aria-label="5 de 5 estrellas">★★★★★</div>
-                  <blockquote>Nos propusieron un jardín de bajo consumo para la terraza y acertaron totalmente. Asesoría honesta, incluso nos quitaron ideas que no nos convenían. Se nota el oficio.</blockquote>
-                  <div class="tst__author">
-                    <span class="tst__avatar" aria-hidden="true">MD</span>
-                    <div><strong>Marta y Diego</strong><span>Terraza en Cuautla</span></div>
-                  </div>
-                </div>
-              </article>
-
-              <article class="tst__slide">
-                <div class="tst__card">
-                  <span class="tst__quote" aria-hidden="true">“</span>
-                  <div class="tst__stars" aria-label="5 de 5 estrellas">★★★★★</div>
-                  <blockquote>La alberca llevaba meses verde y ya habíamos gastado en productos sin resultado. En una semana quedó cristalina y ahora llevan el mantenimiento puntual. Se nota que saben de equipos.</blockquote>
-                  <div class="tst__author">
-                    <span class="tst__avatar" aria-hidden="true">RG</span>
-                    <div><strong>Roberto G.</strong><span>Alberca en Oaxtepec</span></div>
-                  </div>
-                </div>
-              </article>
-
-              <article class="tst__slide">
-                <div class="tst__card">
-                  <span class="tst__quote" aria-hidden="true">“</span>
-                  <div class="tst__stars" aria-label="5 de 5 estrellas">★★★★★</div>
-                  <blockquote>Tuvimos hormigas y roedores en el jardín. Fumigaron casa y exterior con mucho cuidado, nos explicaron todo y volvieron para el seguimiento. Ya no hemos visto nada.</blockquote>
-                  <div class="tst__author">
-                    <span class="tst__avatar" aria-hidden="true">FS</span>
-                    <div><strong>Familia Sánchez</strong><span>Casa en Yautepec</span></div>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <div class="tst__nav">
-            <button class="tst__arrow" data-prev aria-label="Opinión anterior">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <div class="tst__dots" id="tstDots"></div>
-            <button class="tst__arrow" data-next aria-label="Opinión siguiente">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== FAQ ===== -->
-    <section class="section" id="faq">
-      <div class="container">
-        <div class="section-head section-head--center reveal">
-          <p class="eyebrow">Dudas frecuentes</p>
-          <h2>Antes de <em>empezar</em></h2>
-        </div>
-
-        <div class="faq reveal">
-          <div class="faq__item">
-            <button class="faq__q" aria-expanded="false">
-              <span>¿La primera visita tiene costo?</span>
-              <span class="faq__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq__panel"><div><p>No. La visita técnica y la cotización son gratuitas y sin compromiso en Cuautla y la zona oriente de Morelos. Medimos, escuchamos y te decimos con honestidad si el proyecto tiene sentido.</p></div></div>
-          </div>
-
-          <div class="faq__item">
-            <button class="faq__q" aria-expanded="false">
-              <span>¿Cuánto tarda un proyecto completo?</span>
-              <span class="faq__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq__panel"><div><p>Un jardín de 200 m² suele tardar entre 2 y 4 semanas desde la aprobación del diseño. Proyectos grandes o con obra civil pueden llegar a 8 semanas. Siempre damos fecha de inicio y fin por escrito.</p></div></div>
-          </div>
-
-          <div class="faq__item">
-            <button class="faq__q" aria-expanded="false">
-              <span>¿Trabajan fuera de la ciudad?</span>
-              <span class="faq__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq__panel"><div><p>Sí. Nuestra base está en Cuautla, pero atendemos Cuernavaca, Yautepec, Oaxtepec y municipios cercanos del oriente de Morelos. Para mantenimiento recurrente trabajamos en un radio de 40 km.</p></div></div>
-          </div>
-
-          <div class="faq__item">
-            <button class="faq__q" aria-expanded="false">
-              <span>¿Qué incluye el mantenimiento mensual?</span>
-              <span class="faq__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq__panel"><div><p>Corte de césped, desbroce, poda ligera, abonado estacional, control de malas hierbas, revisión del riego y limpieza general. La frecuencia se ajusta a tu jardín y al clima.</p></div></div>
-          </div>
-
-          <div class="faq__item">
-            <button class="faq__q" aria-expanded="false">
-              <span>¿Y si el diseño no me convence?</span>
-              <span class="faq__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq__panel"><div><p>Rehacemos el diseño hasta dos veces sin costo antes de empezar la obra. Preferimos perder una semana a construir algo que no te enamore.</p></div></div>
-          </div>
-
-          <div class="faq__item">
-            <button class="faq__q" aria-expanded="false">
-              <span>¿Cada cuánto se le da mantenimiento a una alberca?</span>
-              <span class="faq__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq__panel"><div><p>Depende del uso y del clima. En temporada de calor recomendamos una visita semanal; en invierno suele bastar cada 15 días. Incluye limpieza, balance químico y revisión del filtrado.</p></div></div>
-          </div>
-
-          <div class="faq__item">
-            <button class="faq__q" aria-expanded="false">
-              <span>¿La fumigación es segura para niños y mascotas?</span>
-              <span class="faq__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq__panel"><div><p>Sí. Usamos productos autorizados de baja toxicidad y te indicamos el tiempo de reingreso a cada área. Aplicamos con protocolo de seguridad y damos seguimiento para confirmar el resultado.</p></div></div>
-          </div>
-
-          <div class="faq__item">
-            <button class="faq__q" aria-expanded="false">
-              <span>¿También instalan filtrado y bombas de calor?</span>
-              <span class="faq__icon" aria-hidden="true"></span>
-            </button>
-            <div class="faq__panel"><div><p>Sí. Instalamos equipos nuevos, cambiamos arena y bombas, reparamos fugas y damos mantenimiento a bombas de calor. Te asesoramos según el tamaño de tu alberca y el uso que le des.</p></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== CONTACTO ===== -->
-    <section class="section contact" id="contacto">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Hablemos</p>
-          <h2>Tu exterior empieza con <em>una conversación</em></h2>
+        <div class="section-head">
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-title">Pide tu cotizaciÃ³n</h2>
+          <p class="section-lead">DÃ©janos tus datos y te contactamos en horario de atenciÃ³n. Si prefieres, llÃ¡manos o escrÃ­benos por WhatsApp.</p>
         </div>
 
         <div class="contact__grid">
-          <aside class="contact__info reveal">
-            <h3>Estamos cerca</h3>
-            <p>Cuéntanos qué tienes en mente. Respondemos en menos de 24 horas hábiles.</p>
-
-            <ul class="contact__list">
+          <aside class="contact__info" aria-label="Datos de contacto">
+            <h3>Estamos para ayudarte</h3>
+            <ul class="contact-list">
               <li>
-                <span class="contact__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
                 </span>
-                <div><span>Teléfono / WhatsApp</span><a href="tel:+5631795392">+56 3179 5392</a></div>
+                <div>
+                  <span class="contact-list__label">TelÃ©fono</span>
+                  <a href="tel:+5631795392" data-contact="phone-text">+56 3179 5392</a>
+                </div>
               </li>
               <li>
-                <span class="contact__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 2.4a10.6 10.6 0 1 1-5.4 19.7l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 0 1 16 5.4Zm-4.9 4.9c-.3 0-.7.1-1 .4-.4.4-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.7 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4l-2.1-1c-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.4.3-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.7 9.7 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.7-.8c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.3Z"/></svg>
                 </span>
-                <div><span>Correo</span><a class="contact__mail" href="mailto:verdemantenimiento.escalona@gmail.com">verdemantenimiento.escalona@gmail.com</a></div>
+                <div>
+                  <span class="contact-list__label">WhatsApp</span>
+                  <a href="https://wa.me/5631795392?text=Hola%20Verde%20Mantenimiento%2C%20quiero%20pedir%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener" data-contact="whatsapp">Escribir por WhatsApp</a>
+                </div>
               </li>
               <li>
-                <span class="contact__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </span>
-                <div><span>Ubicación</span><p data-cms="business.address">Cuautla, Morelos · México</p></div>
+                <div>
+                  <span class="contact-list__label">Correo</span>
+                  <a href="mailto:verdemantenimiento.escalona@gmail.com" data-contact="email">verdemantenimiento.escalona@gmail.com</a>
+                </div>
               </li>
               <li>
-                <span class="contact__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </span>
-                <div><span>Horario</span><p data-cms="business.schedule">Lun–Vie 8:00–18:00 · Sáb 9:00–14:00</p></div>
+                <div>
+                  <span class="contact-list__label">Horario</span>
+                  <p data-contact="schedule">Lunes a viernes de 8:00 a 18:00 Â· SÃ¡bado de 9:00 a 14:00</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg>
+                </span>
+                <div>
+                  <span class="contact-list__label">Localidades atendidas</span>
+                  <p data-contact="coverage">Cuautla y la zona oriente de Morelos</p>
+                </div>
               </li>
             </ul>
           </aside>
 
-          <form class="form reveal" id="contactForm" novalidate>
-            <div class="form__row">
-              <div class="form__field">
-                <label for="name">Nombre</label>
-                <input type="text" id="name" name="name" placeholder="Tu nombre" autocomplete="name" required>
-              </div>
-              <div class="form__field">
-                <label for="phone">Teléfono</label>
-                <input type="tel" id="phone" name="phone" placeholder="3179 5392" autocomplete="tel" required>
-              </div>
+          <form class="quote-form" id="quoteForm" name="cotizacion" method="POST" action="/gracias.html" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="cotizacion">
+            <p class="visually-hidden" aria-hidden="true">
+              <label>No llenar este campo <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+            </p>
+
+            <h3 id="cotizacion">CuÃ©ntanos quÃ© necesitas</h3>
+            <p class="quote-form__intro">Los campos marcados con <span aria-hidden="true">*</span> son obligatorios. Te respondemos en horario de atenciÃ³n.</p>
+
+            <div class="field">
+              <label for="name">Nombre <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="nombre" autocomplete="name" required aria-describedby="name-error">
+              <p class="field__error" id="name-error" hidden></p>
             </div>
 
-            <div class="form__field">
-              <label for="email">Correo electrónico</label>
-              <input type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
+            <div class="field">
+              <label for="phone">TelÃ©fono <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="telefono" autocomplete="tel" inputmode="tel" required aria-describedby="phone-hint phone-error">
+              <p class="field__hint" id="phone-hint">Incluye lada si es de otra localidad.</p>
+              <p class="field__error" id="phone-error" hidden></p>
             </div>
 
-            <div class="form__field">
-              <label for="service">¿Qué te interesa?</label>
+            <div class="field">
+              <label for="municipio">Municipio o localidad <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="municipio" name="municipio" autocomplete="address-level2" placeholder="Ej. Cuautla" required aria-describedby="municipio-hint municipio-error">
+              <p class="field__hint" id="municipio-hint">EscrÃ­benos tu localidad y te confirmamos si podemos atenderte.</p>
+              <p class="field__error" id="municipio-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="service">Servicio que te interesa <span class="req" aria-hidden="true">*</span></label>
               <div class="select-wrap">
-                <select id="service" name="service">
-                  <option>Diseño y paisajismo</option>
-                  <option>Mantenimiento de jardín</option>
-                  <option>Mantenimiento de alberca</option>
-                  <option>Filtrado y bombas de calor</option>
-                  <option>Fumigación de casa y jardín</option>
-                  <option>Césped y plantación</option>
-                  <option>Poda y tala</option>
-                  <option>Riego automático</option>
-                  <option>Iluminación exterior</option>
-                  <option>Otra cosa</option>
+                <select id="service" name="servicio" required aria-describedby="service-error">
+                  <option value="">Elige un servicio</option>
+                  <option value="Jardines">Jardines</option>
+                  <option value="Albercas">Albercas</option>
+                  <option value="FumigaciÃ³n">FumigaciÃ³n</option>
+                  <option value="Varios">Varios o no estoy seguro</option>
                 </select>
               </div>
+              <p class="field__error" id="service-error" hidden></p>
             </div>
 
-            <div class="form__field">
-              <label for="message">Cuéntanos</label>
-              <textarea id="message" name="message" rows="4" placeholder="Zona, superficie aproximada, tipo de alberca, ideas…"></textarea>
+            <div class="field">
+              <label for="mensaje">Â¿QuÃ© necesitas? <span class="optional">(opcional)</span></label>
+              <textarea id="mensaje" name="mensaje" rows="4" aria-describedby="mensaje-hint"></textarea>
+              <p class="field__hint" id="mensaje-hint">CuÃ©ntanos el tamaÃ±o aproximado, el problema o lo que te gustarÃ­a hacer.</p>
             </div>
 
-            <div class="form__check">
-              <input type="checkbox" id="privacy" required>
-              <label for="privacy">He leído y acepto la <a href="#">política de privacidad</a>.</label>
+            <div class="field field--check">
+              <input type="checkbox" id="privacidad" name="privacidad" required aria-describedby="privacidad-error">
+              <label for="privacidad">Acepto el <a href="privacidad.html">aviso de privacidad</a>. <span class="req" aria-hidden="true">*</span></label>
+              <p class="field__error" id="privacidad-error" hidden></p>
             </div>
 
-            <button class="btn btn--primary form__submit" type="submit">Enviar solicitud</button>
-            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+            <button class="btn btn--primary btn--block" type="submit" id="submitBtn">Enviar solicitud</button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite" tabindex="-1"></p>
+            <p class="quote-form__fine">Usaremos tus datos solo para contactarte sobre tu cotizaciÃ³n. Puedes consultar el <a href="privacidad.html">aviso de privacidad</a>.</p>
           </form>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
+  <!-- ===== PIE DE PÃGINA ===== -->
+  <footer class="site-footer">
     <div class="container footer__grid">
       <div class="footer__brand">
-        <a class="brand brand--logo" href="#inicio">
-          <img src="assets/img/logo.png" alt="Verde Mantenimiento" width="195" height="106" decoding="async">
+        <a class="brand brand--footer" href="#inicio">
+          <img class="brand__mark" src="assets/img/logo-mark-gold.png" width="48" height="48" alt="" aria-hidden="true" decoding="async">
+          <span class="brand__text">
+            <strong>Verde Mantenimiento</strong>
+            <small>Jardines Â· Albercas Â· FumigaciÃ³n</small>
+          </span>
         </a>
-        <p>Jardines, albercas y hogares cuidados por el mismo equipo en Cuautla y la zona oriente de Morelos. Diseño, instalación y mantenimiento con el mismo cariño.</p>
-        <div class="footer__social">
-          <a href="#" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
-          </a>
-          <a href="#" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5h2.5V5.5H14c-2.2 0-4 1.8-4 4v2H8v3h2V21h3v-6.5h2.5l.5-3H13v-2c0-.6.4-1 1-1Z"/></svg>
-          </a>
-          <a href="https://wa.me/5631795392" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 12a8 8 0 0 1-11.8 7.1L4 20l.9-4.1A8 8 0 1 1 20 12Z" stroke-linejoin="round"/><path d="M8.8 8.2c.2-.5.4-.5.7-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.3.5.8 1.1 1.4 1.5.5.3.8.4 1 .2l.6-.6c.2-.2.4-.2.6-.1l1.5.7c.3.2.3.4.3.6 0 .6-.4 1.4-1 1.7-.6.3-1.3.3-2.5-.2-1.7-.7-3.2-2.2-3.9-3.6-.5-1-.4-2-.1-2.6Z" fill="currentColor" stroke="none"/></svg>
-          </a>
-        </div>
+        <p>Jardines, albercas y fumigaciÃ³n en Cuautla y la zona oriente de Morelos.</p>
+        <p data-contact="address">Cuautla, Morelos Â· MÃ©xico</p>
       </div>
 
-      <nav class="footer__col" aria-label="Enlaces de servicios">
-        <h4>Servicios</h4>
-        <a href="#servicios">Diseño y paisajismo</a>
-        <a href="#servicios">Mantenimiento de jardín</a>
-        <a href="#albercas">Albercas y filtrado</a>
-        <a href="#albercas">Bombas de calor</a>
-        <a href="#fumigacion">Fumigación</a>
-        <a href="#presupuesto">Cotizador</a>
+      <nav class="footer__col" aria-label="Servicios">
+        <h3>Servicios</h3>
+        <a href="#jardines">Jardines</a>
+        <a href="#albercas">Albercas</a>
+        <a href="#fumigacion">FumigaciÃ³n</a>
       </nav>
 
-      <nav class="footer__col" aria-label="Enlaces de empresa">
-        <h4>Empresa</h4>
-        <a href="#nosotros">Sobre nosotros</a>
-        <a href="#proceso">Cómo trabajamos</a>
-        <a href="#galeria">Galería</a>
-        <a href="#opiniones">Opiniones</a>
+      <nav class="footer__col" aria-label="InformaciÃ³n">
+        <h3>InformaciÃ³n</h3>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#proceso">AsÃ­ trabajamos</a>
+        <a href="#consejos">Consejos</a>
         <a href="#faq">Preguntas frecuentes</a>
       </nav>
 
-      <div class="footer__col footer__news">
-        <h4>Ideas verdes, una vez al mes</h4>
-        <p>Consejos de temporada, sin spam.</p>
-        <form class="newsletter" id="newsletterForm" novalidate>
-          <label class="visually-hidden" for="newsEmail">Tu correo</label>
-          <input type="email" id="newsEmail" placeholder="tu@correo.com" required>
-          <button type="submit" aria-label="Suscribirme">→</button>
-        </form>
-        <p class="newsletter__status" id="newsletterStatus" role="status" aria-live="polite"></p>
+      <div class="footer__col">
+        <h3>Contacto</h3>
+        <a href="tel:+5631795392" data-contact="phone-text">+56 3179 5392</a>
+        <a href="mailto:verdemantenimiento.escalona@gmail.com" data-contact="email">verdemantenimiento.escalona@gmail.com</a>
+        <a href="https://wa.me/5631795392?text=Hola%20Verde%20Mantenimiento%2C%20quiero%20pedir%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener" data-contact="whatsapp">WhatsApp</a>
+        <p data-contact="schedule">Lunes a viernes de 8:00 a 18:00 Â· SÃ¡bado de 9:00 a 14:00</p>
       </div>
     </div>
 
     <div class="container footer__bottom">
-      <p>© <span id="year">2026</span> Verde Mantenimiento · Jardinería, Albercas y Fumigación. Todos los derechos reservados.</p>
-      <div class="footer__legal">
-        <a href="#">Aviso legal</a>
-        <a href="#">Privacidad</a>
-        <a href="#">Cookies</a>
-      </div>
+      <p>Â© <span id="year">2026</span> Verde Mantenimiento. Todos los derechos reservados.</p>
+      <a href="privacidad.html">Aviso de privacidad</a>
     </div>
   </footer>
 
-  <!-- Barra de navegación inferior (móvil) -->
-  <nav class="dock" id="dock" aria-label="Navegación rápida">
-    <a class="dock__item" href="#inicio" data-target="inicio">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-9.5Z" stroke-linejoin="round"/></svg>
-      <span>Inicio</span>
+  <!-- ===== ACCIONES RÃPIDAS (MÃ“VIL Y TABLETA) ===== -->
+  <nav class="action-bar" aria-label="Acciones rÃ¡pidas">
+    <a class="action-bar__btn action-bar__btn--call" href="tel:+5631795392">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10.3 19.5 4.5 13.7 4.5 5.5c0-1.1.9-2 2-2Z" stroke-linejoin="round"/></svg>
+      <span>Llamar</span>
     </a>
-    <a class="dock__item" href="#servicios" data-target="servicios">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
-      <span>Servicios</span>
-    </a>
-    <a class="dock__item dock__item--cta" href="#presupuesto" data-target="presupuesto">
-      <span class="dock__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7M8.5 11h.01M8.5 15h.01M12 11h.01M12 15h.01M15.5 11h.01M15.5 15h.01" stroke-linecap="round"/></svg></span>
-      <span>Cotizar</span>
-    </a>
-    <a class="dock__item dock__item--wa" href="https://wa.me/5631795392?text=Hola%20Verde%20Mantenimiento%2C%20me%20gustar%C3%ADa%20pedir%20una%20cotizaci%C3%B3n%20para%20mi%20jard%C3%ADn%20o%20alberca." target="_blank" rel="noopener">
+    <a class="action-bar__btn action-bar__btn--wa" href="https://wa.me/5631795392?text=Hola%20Verde%20Mantenimiento%2C%20quiero%20pedir%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">
       <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 2.4a10.6 10.6 0 1 1-5.4 19.7l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 0 1 16 5.4Zm-4.9 4.9c-.3 0-.7.1-1 .4-.4.4-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.7 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4l-2.1-1c-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.4.3-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.7 9.7 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.7-.8c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.3Z"/></svg>
       <span>WhatsApp</span>
     </a>
+    <a class="action-bar__btn action-bar__btn--quote" href="#cotizacion">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4" stroke-linecap="round"/></svg>
+      <span>CotizaciÃ³n</span>
+    </a>
   </nav>
-
-  <!-- Botón WhatsApp flotante -->
-  <a class="whatsapp" href="https://wa.me/5631795392?text=Hola%20Verde%20Mantenimiento%2C%20me%20gustar%C3%ADa%20pedir%20una%20cotizaci%C3%B3n%20para%20mi%20jard%C3%ADn%20o%20alberca." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
-    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 2.4a10.6 10.6 0 1 1-5.4 19.7l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 0 1 16 5.4Zm-4.9 4.9c-.3 0-.7.1-1 .4-.4.4-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.7 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4l-2.1-1c-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.4.3-.7.1a8.7 8.7 0 0 1-2.6-1.6 9.7 9.7 0 0 1-1.8-2.2c-.2-.3 0-.5.1-.7l.7-.8c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.3Z"/></svg>
-  </a>
-
-  <!-- Lightbox galería -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" aria-hidden="true">
-    <button class="lightbox__close" id="lbClose" aria-label="Cerrar galería">×</button>
-    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Imagen anterior">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-    <figure class="lightbox__figure">
-      <img id="lbImg" alt="">
-      <figcaption id="lbCap"></figcaption>
-      <p class="lightbox__count" id="lbCount"></p>
-    </figure>
-    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Imagen siguiente">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </button>
-  </div>
 
   <script src="assets/js/content.js"></script>
   <script src="assets/js/main.js"></script>

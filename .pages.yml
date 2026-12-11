@@ -32,6 +32,13 @@ content:
           - name: schedule
             label: Horario
             type: string
+          - name: coverage
+            label: Localidades atendidas (texto visible)
+            type: string
+          - name: areaServed
+            label: Zonas para buscadores
+            type: string
+            list: true
 
       - name: hero
         label: Portada
@@ -47,36 +54,82 @@ content:
           - name: lead
             label: Texto de introducción
             type: text
+          - name: image
+            label: Fotografía de portada
+            type: image
+          - name: imageAlt
+            label: Descripción de la fotografía (accesibilidad)
+            type: string
+          - name: caption
+            label: Frase bajo la fotografía
+            type: string
 
       - name: services
         label: Servicios
         type: object
         list: true
         fields:
-          - name: title
-            label: Nombre del servicio
+          - name: id
+            label: Área (no cambiar)
+            type: select
+            options:
+              values:
+                - value: jardines
+                  label: Jardines
+                - value: albercas
+                  label: Albercas
+                - value: fumigacion
+                  label: Fumigación
+          - name: eyebrow
+            label: Nombre corto del área
             type: string
-          - name: text
+          - name: title
+            label: Título del servicio
+            type: string
+          - name: intro
             label: Descripción
             type: text
+          - name: includes
+            label: Qué incluye
+            type: string
+            list: true
+          - name: audience
+            label: Para quién es
+            type: text
+          - name: how
+            label: Cómo pedir una visita
+            type: text
+          - name: image
+            label: Fotografía del servicio
+            type: image
+          - name: imageAlt
+            label: Descripción de la fotografía (accesibilidad)
+            type: string
 
-      - name: testimonials
-        label: Opiniones
+      - name: process
+        label: Así trabajamos
         type: object
         list: true
         fields:
-          - name: quote
-            label: Opinión
+          - name: title
+            label: Título del paso
+            type: string
+          - name: text
+            label: Explicación
             type: text
-          - name: name
-            label: Nombre
+
+      - name: tips
+        label: Consejos de mantenimiento
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Título
             type: string
-          - name: place
-            label: Lugar o rol
+          - name: items
+            label: Consejos
             type: string
-          - name: initials
-            label: Iniciales del avatar
-            type: string
+            list: true
 
       - name: faq
         label: Preguntas frecuentes
@@ -89,35 +142,3 @@ content:
           - name: answer
             label: Respuesta
             type: text
-
-      - name: gallery
-        label: Galería
-        type: object
-        list: true
-        fields:
-          - name: category
-            label: Categoría
-            type: select
-            options:
-              values:
-                - value: jardines
-                  label: Jardines
-                - value: albercas
-                  label: Albercas
-                - value: fumigacion
-                  label: Fumigación
-          - name: label
-            label: Texto sobre la imagen
-            type: string
-          - name: caption
-            label: Descripción al ampliar
-            type: string
-          - name: alt
-            label: Texto alternativo (accesibilidad)
-            type: string
-          - name: image
-            label: Imagen
-            type: image
-          - name: full
-            label: Imagen grande (opcional)
-            type: image

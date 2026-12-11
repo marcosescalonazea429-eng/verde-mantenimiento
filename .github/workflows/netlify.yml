@@ -15,7 +15,7 @@ jobs:
       - name: Preparar archivos del sitio
         run: |
           mkdir -p dist
-          cp -r index.html robots.txt sitemap.xml _headers netlify.toml assets content dist/
+          cp -r index.html privacidad.html gracias.html robots.txt sitemap.xml _headers netlify.toml assets content dist/
 
       - name: Publicar en Netlify
         env:
